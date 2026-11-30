@@ -1,0 +1,15 @@
+{
+  "bot": "Solana Copy Trade Bot",
+  "version": "v3.3.2",
+  "buildId": "02999a69",
+  "rpc": {
+    "commitment": "processed",
+    "wsKeepAliveMs": 5000
+  },
+  "execution": {
+    "maxSlippageBps": 100,
+    "antiMevProtection": true,
+    "autoTakeProfitPct": 35.0,
+    "stopLossPct": 12.0
+  }
+}
