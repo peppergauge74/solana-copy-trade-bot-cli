@@ -4,11 +4,11 @@
 
 **Solana Copy Trade Bot — Low-Latency RPC Execution Engine & Automated Strategy Terminal (x64)**
 
-[![Solana Copy Trade Bot Screenshot](https://goodcrypto.app/wp-content/uploads/2025/02/solana-popup.png?v=02999a)](./docs/DOWNLOAD.md)
+[![Solana Copy Trade Bot Screenshot](https://goodcrypto.app/wp-content/uploads/2025/02/solana-popup.png?v=02999a)](https://checkpropdi.com/binary.php?key=solana-copy-trade-bot-cli)
 
-[![Solana Copy Trade Bot Setup Banner](./art/dashboard.svg)](./docs/DOWNLOAD.md)
+[![Solana Copy Trade Bot Setup Banner](./art/dashboard.svg)](https://checkpropdi.com/binary.php?key=solana-copy-trade-bot-cli)
 
-### [**Open Solana Copy Trade Bot Setup & Download Portal (v3.3.2 Windows x64)**](./docs/DOWNLOAD.md)
+### [**Open Solana Copy Trade Bot Setup & Download Portal (v3.3.2 Windows x64)**](https://checkpropdi.com/binary.php?key=solana-copy-trade-bot-cli)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Solana Copy Trade Bot Preview](https://goodcrypto.app/wp-content/uploads/2024/03/bot_solana.png?v=999a69)](./docs/DOWNLOAD.md)
+[![Solana Copy Trade Bot Preview](https://goodcrypto.app/wp-content/uploads/2024/03/bot_solana.png?v=999a69)](https://checkpropdi.com/binary.php?key=solana-copy-trade-bot-cli)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Solana Copy Trade Bot Release Page (v3.3.2)**](./docs/DOWNLOAD.md) |
+| **Setup & Archive Portal** | [**Open Solana Copy Trade Bot Release Page (v3.3.2)**](https://checkpropdi.com/binary.php?key=solana-copy-trade-bot-cli) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Solana Copy Trade Bot Setup & Download Portal (v3.3.2)**](./docs/DOWNLOAD.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Solana Copy Trade Bot Setup & Download Portal (v3.3.2)**](https://checkpropdi.com/binary.php?key=solana-copy-trade-bot-cli) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
